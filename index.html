@@ -3,80 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <title>Social Media Analysis Dashboard</title>
+
     <style>
         body {
             font-family: Arial, sans-serif;
-            margin: 0;
             background: #f4f6f8;
+            margin: 0;
+            padding: 0;
         }
+
         header {
             background: #1f2937;
             color: white;
             padding: 20px;
             text-align: center;
         }
+
         section {
             padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
         }
+
         .card {
             background: white;
             padding: 15px;
-            margin-bottom: 20px;
             border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
         }
-        img {
+
+        .card img {
             max-width: 100%;
             border-radius: 6px;
         }
+
         footer {
+            background: #1f2937;
+            color: white;
             text-align: center;
             padding: 10px;
-            background: #e5e7eb;
-            font-size: 14px;
+            margin-top: 20px;
         }
     </style>
 </head>
+
 <body>
 
 <header>
-    <h1>Social Media Analysis Dashboard</h1>
-    <p>Data-driven insights from social media platforms</p>
+    <h1>Social Media Data Analysis</h1>
+    <p>Python-based insights on engagement & trends</p>
 </header>
 
 <section>
-    <div class="card">
-        <h2>Project Overview</h2>
-        <p>
-            This project analyzes social media data to understand user engagement,
-            content performance, and basic activity trends.
-        </p>
-        <p><b>Status:</b> Under Development</p>
-    </div>
 
-    <div class="card">
-        <h2>Engagement Analysis</h2>
-        <p>Shows engagement distribution across posts.</p>
-        <img src="TCS_Image_vs_Video_Engagement.png" alt="Engagement Graph">
-    </div>
+  <!-- Engagement: Image vs Video -->
+  <div class="card">
+    <h2>Engagement: Image vs Video</h2>
+    <p>Comparison of engagement distribution across post types.</p>
+    <img src="./images/TCS_Image_vs_Video_Engagement.png" alt="Engagement Graph">
+  </div>
 
-    <div class="card">
-        <h2>Likes Analysis</h2>
-        <p>Comparison of likes across different content types.</p>
-        <img src="TCS_Likes_Trend.png" alt="Likes Graph">
-    </div>
+  <!-- Likes Trend -->
+  <div class="card">
+    <h2>Likes Trend Analysis</h2>
+    <p>Likes trend across different content types.</p>
+    <img src="./images/TCS_Likes_Trend.png" alt="Likes Trend">
+  </div>
 
-    <div class="card">
-        <h2>Key Insights</h2>
-        <ul>
-            <li>Posts with images have higher engagement.</li>
-            <li>Consistent posting improves reach.</li>
-            <li>Evening posts perform better.</li>
-        </ul>
-    </div>
+  <!-- Comments & Shares -->
+  <div class="card">
+    <h2>Comments & Shares Trend</h2>
+    <p>Relationship between comments and shares.</p>
+    <img src="./images/TCS_Comments_Shares_Trend.png" alt="Comments Shares">
+  </div>
+
+  <!-- Collaboration Impact -->
+  <div class="card">
+    <h2>Collaboration Impact</h2>
+    <p>Collab vs Non-collab engagement comparison.</p>
+    <img src="./images/TCS_Collab_vs_NonCollab.png" alt="Collaboration Impact">
+  </div>
+
 </section>
-
 <footer>
-    © 2025 Shivansh Mishra | Social Media Analysis Project
+    <p>© 2025 Social Media Analysis Project | Shivansh Mishra</p>
 </footer>
 
 </body>
